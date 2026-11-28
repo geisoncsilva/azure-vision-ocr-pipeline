@@ -1,0 +1,45 @@
+{
+  "modelVersion": "2024-02-01",
+  "metadata": {
+    "width": 1280,
+    "height": 720
+  },
+  "readResult": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "text": "TRANSPORTADORA VELOZ LOG S.A.",
+            "boundingPolygon": [
+              { "x": 112, "y": 84 },
+              { "x": 640, "y": 84 },
+              { "x": 640, "y": 118 },
+              { "x": 112, "y": 118 }
+            ],
+            "words": [
+              { "text": "TRANSPORTADORA", "confidence": 0.996 },
+              { "text": "VELOZ", "confidence": 0.994 },
+              { "text": "LOG", "confidence": 0.991 },
+              { "text": "S.A.", "confidence": 0.988 }
+            ]
+          },
+          {
+            "text": "CÓDIGO DE RASTREIO: BR984726150VL",
+            "boundingPolygon": [
+              { "x": 115, "y": 310 },
+              { "x": 690, "y": 312 },
+              { "x": 690, "y": 348 },
+              { "x": 115, "y": 346 }
+            ],
+            "words": [
+              { "text": "CÓDIGO", "confidence": 0.992 },
+              { "text": "DE", "confidence": 0.998 },
+              { "text": "RASTREIO:", "confidence": 0.989 },
+              { "text": "BR984726150VL", "confidence": 0.995 }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "modelVersion": "2024-02-01",
+  "metadata": {
+    "width": 1792,
+    "height": 2400
+  },
+  "readResult": {
+    "blocks": [
+      {
+        "lines": [
+          {
+            "text": "NFS-e Nº 20260004819",
+            "boundingPolygon": [
+              { "x": 900, "y": 452 },
+              { "x": 1424, "y": 452 },
+              { "x": 1424, "y": 626 },
+              { "x": 900, "y": 626 }
+            ],
+            "confidence": 0.993,
+            "words": [
+              { "text": "NFS-e", "confidence": 0.994 },
+              { "text": "Nº", "confidence": 0.992 },
+              { "text": "20260004819", "confidence": 0.995 }
+            ]
+          },
+          {
+            "text": "CNPJ: 34.819.204/0001-72",
+            "boundingPolygon": [
+              { "x": 156, "y": 864 },
+              { "x": 742, "y": 824 },
+              { "x": 756, "y": 958 },
+              { "x": 166, "y": 1000 }
+            ],
+            "confidence": 0.992,
+            "words": [
+              { "text": "CNPJ:", "confidence": 0.991 },
+              { "text": "34.819.204/0001-72", "confidence": 0.994 }
+            ]
+          },
+          {
+            "text": "VALOR TOTAL DA NOTA: R$ 14.500,00",
+            "boundingPolygon": [
+              { "x": 348, "y": 1680 },
+              { "x": 1124, "y": 1620 },
+              { "x": 1138, "y": 1752 },
+              { "x": 358, "y": 1814 }
+            ],
+            "confidence": 0.991,
+            "words": [
+              { "text": "VALOR", "confidence": 0.991 },
+              { "text": "TOTAL", "confidence": 0.993 },
+              { "text": "DA", "confidence": 0.997 },
+              { "text": "NOTA:", "confidence": 0.992 },
+              { "text": "R$", "confidence": 0.995 },
+              { "text": "14.500,00", "confidence": 0.996 }
+            ]
+          },
+          {
+            "text": "CÓDIGO DE VERIFICAÇÃO: X9K2-P8M4-L1Q7",
+            "boundingPolygon": [
+              { "x": 426, "y": 2210 },
+              { "x": 1390, "y": 2110 },
+              { "x": 1406, "y": 2240 },
+              { "x": 438, "y": 2340 }
+            ],
+            "confidence": 0.989,
+            "words": [
+              { "text": "CÓDIGO", "confidence": 0.991 },
+              { "text": "DE", "confidence": 0.997 },
+              { "text": "VERIFICAÇÃO:", "confidence": 0.989 },
+              { "text": "X9K2-P8M4-L1Q7", "confidence": 0.993 }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
